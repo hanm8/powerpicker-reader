@@ -1,0 +1,15 @@
+{
+  "name": "powerpicker",
+  "description": "Public Australian electricity plan comparisons",
+  "owner": {
+    "name": "PowerPicker",
+    "url": "https://powerpicker.com.au"
+  },
+  "plugins": [
+    {
+      "name": "powerpicker",
+      "source": "./plugins/powerpicker",
+      "description": "Read Australian solar feed-in comparisons, free electricity hours and ZeroHero terms by network. Check the assumptions and link to the matching PowerPicker page."
+    }
+  ]
+}
