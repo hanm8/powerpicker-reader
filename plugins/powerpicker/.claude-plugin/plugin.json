@@ -1,7 +1,7 @@
 {
   "name": "powerpicker",
   "displayName": "PowerPicker",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Read Australian solar feed-in comparisons, free electricity hours and ZeroHero terms by network. Check the assumptions and link to the matching PowerPicker page.",
   "author": {
     "name": "PowerPicker",
