@@ -1,12 +1,24 @@
 {
   "name": "powerpicker",
   "displayName": "PowerPicker",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Read Australian solar feed-in comparisons, free electricity hours and ZeroHero terms by network. Check the assumptions and link to the matching PowerPicker page.",
   "author": {
     "name": "PowerPicker",
     "url": "https://powerpicker.com.au"
   },
   "homepage": "https://powerpicker.com.au",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "Australia",
+    "electricity",
+    "solar",
+    "feed-in tariffs",
+    "energy plans"
+  ],
+  "repository": "https://github.com/hanm8/powerpicker-reader",
+  "privacyPolicyUrl": "https://github.com/hanm8/powerpicker-reader/blob/main/PRIVACY.md",
+  "documentationUrl": "https://github.com/hanm8/powerpicker-reader#readme",
+  "supportUrl": "https://github.com/hanm8/powerpicker-reader/issues",
+  "termsOfServiceUrl": "https://powerpicker.com.au/terms"
 }
